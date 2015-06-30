@@ -2,31 +2,31 @@ Welcome to the explore-CI wiki!
 
 # Scrum Tasks
 
-### Security Model
+1 Security Model
 
-### Username Application Information (FU)
+2 Username Application Information (FU)
 
-### Project Management
+3 Project Management
 
-### Infrastructure to support Testing (Hudson / Jenkins etc) - The Test Platform
+4 Infrastructure to support Testing (Hudson / Jenkins etc) - The Test Platform
 
-### Capture / Document Project Learnings
+5 Capture / Document Project Learnings
 
-### Application Data Model / Data Set (FU)
+6 Application Data Model / Data Set (FU)
 
-### Hardware Infrastructure
+7 Hardware Infrastructure
 
-### Wiki Page for Project (overview, team, objectives, connectivity)
+8 Wiki Page for Project (overview, team, objectives, connectivity)
 
-### Mobile Application
+9 Mobile Application
 
-### REST API's to support Mobile App
+10 REST API's to support Mobile App
 
-### Determine Source Code Repository (Public / Private GIT)
+11 Determine Source Code Repository (Public / Private GIT)
 
-### Provisioning (How do we automate? docker, puppet, chef)
+12 Provisioning (How do we automate? docker, puppet, chef)
 
-### Process for On-Boarding new content / source code / sub-projects - naming etc
+13 Process for On-Boarding new content / source code / sub-projects - naming etc
 
 
 
